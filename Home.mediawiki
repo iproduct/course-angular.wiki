@@ -1,7 +1,7 @@
 ==Welcome to the Angular 2 and TypeScript Web Application Development wiki!==
 
 === Course Program ===
-# [http://iproduct.org/wp-content/uploads/2016/08/IPT_Angular2_TypeScript.pdf Angular 2 and TypeScript Web  Application Development Course Program \[ .PDF \]]
+# [http://iproduct.org/wp-content/uploads/2016/08/IPT_Angular2_TypeScript.pdf Angular 2 and TypeScript Web  Application Development Course Program [.PDF\]]
 
 # [ https://docs.google.com/document/d/1aZtPP3mraG5evEAZxLR9Uu0vsEnIad8nXcFKwRG055I/edit?usp=sharing Project Summary - example template] - necessary to be discussed face-to-face with instructor during classes and added to  [https://docs.google.com/spreadsheets/d/1L9msCs94DkgEDRUUlPUZCk6S0wpQArFv27BkPT3CIas/edit?usp=sharing spreadsheet in Google docs].
 
