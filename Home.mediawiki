@@ -13,6 +13,8 @@
 
 # [http://iproduct.org/wp-content/uploads/2016/10/Angular2_TypeScript_Iliev_2016_03.pdf Presentation 3: Introduction to Single Page Applications (SPA) Development Using Angular 2 and TypeScript]
 
+# [http://iproduct.org/wp-content/uploads/2016/10/Angular2_TypeScript_Iliev_2016_04.pdf Presentation 4: Angular 2 Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
+
 
 
 
