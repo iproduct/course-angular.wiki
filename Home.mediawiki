@@ -15,7 +15,7 @@
 
 # [http://iproduct.org/wp-content/uploads/2016/10/Angular2_TypeScript_Iliev_2016_04.pdf Presentation 4: Angular 2 Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
 
-# [http://iproduct.org/wp-content/uploads/2016/10/Angular2_TypeScript_Iliev_2016_05.pdf Presentation 5: Angular 2 Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
+# [http://iproduct.org/wp-content/uploads/2016/10/Angular2_TypeScript_Iliev_2016_05.pdf Presentation 5: Angular 2: Http Client, JSONP, CORS, RxJS]
 
 
 
