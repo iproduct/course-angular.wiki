@@ -15,9 +15,11 @@
 
 # [http://iproduct.org/wp-content/uploads/2016/11/Angular2_TypeScript_Iliev_2016_04.pdf Presentation 4: Angular 2 Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
 
-# [http://iproduct.org/wp-content/uploads/2016/11/Angular2_TypeScript_Iliev_2016_05.pdf Presentation 5: Angular 2: Http Client, JSONP, CORS, RxJS]
+# [http://iproduct.org/wp-content/uploads/2016/11/Angular2_TypeScript_Iliev_2016_05.pdf Presentation 5: Angular 2 Template Syntax in Depth. Built-in and custom Pipes]
 
-# [http://iproduct.org/wp-content/uploads/2016/11/Angular2_TypeScript_Iliev_2016_06.pdf Presentation 6: Angular 2 Advanced Components. Components Testing]
+# [http://iproduct.org/wp-content/uploads/2016/11/Angular2_TypeScript_Iliev_2016_07.pdf Presentation 7: Angular 2: Http Client, JSONP, CORS, RxJS]
+
+# [http://iproduct.org/wp-content/uploads/2016/11/Angular2_TypeScript_Iliev_2016_08.pdf Presentation 8: Angular 2 Advanced Components. Components Testing]
 
 
 
