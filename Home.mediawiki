@@ -1,7 +1,7 @@
 ==Welcome to the Angular 2 and TypeScript Web Application Development wiki!==
 
 === Course Program and Materials ===
-# [http://iproduct.org/wp-content/uploads/2017/03/IPT_Angular2_TypeScript.pdf Angular 2 + TypeScript Web Application Development Course Program [.PDF]]
+# [http://iproduct.org/wp-content/uploads/2017/03/IPT_Angular2_TypeScript.pdf Angular 2 + TypeScript Course Program [.PDF]]
 
 # [https://docs.google.com/document/d/1f4-VxtFCHS1ivxC4oeXCvXxJcHs5gZd6mOGTBOo_Yes/edit?usp=sharing Online Knowledge Testing System (OKTS) - Project Summary + REST API Description]
 
