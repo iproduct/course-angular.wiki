@@ -1,25 +1,23 @@
 ==Welcome to the Angular 2 and TypeScript Web Application Development wiki!==
 
 === Course Program and Materials ===
-# [http://iproduct.org/wp-content/uploads/2016/11/IPT_Angular2_TypeScript.pdf Angular 2 and TypeScript Web  Application Development Course Program [.PDF]]
+# [http://iproduct.org/wp-content/uploads/2017/03/IPT_Angular2_TypeScript.pdf Angular 2 + TypeScript Web Application Development Course Program [.PDF]]
 
 # [https://docs.google.com/document/d/1f4-VxtFCHS1ivxC4oeXCvXxJcHs5gZd6mOGTBOo_Yes/edit?usp=sharing Online Knowledge Testing System (OKTS) - Project Summary + REST API Description]
 
 === Presentations ===
 
-# [http://iproduct.org/wp-content/uploads/2016/10/Angular2_TypeScript_Iliev_2016_01.pdf Presentation 1: Object-Oriented JavaScript. ECMAScript 6. JS Design Patterns. JS Module Systems]
+# [http://iproduct.org/wp-content/uploads/2017/03/Angular2_TypeScript_Iliev_2017_01.pdf Presentations 1: Introduction to TypeScript]
 
-# [http://iproduct.org/wp-content/uploads/2016/10/Angular2_TypeScript_Iliev_2016_02.pdf Presentation 2: Introduction to TypeScript]
+# [http://iproduct.org/wp-content/uploads/2016/10/Angular2_TypeScript_Iliev_2016_03.pdf Presentation 2: Introduction to Single Page Applications (SPA) Development Using Angular 2 and TypeScript]
 
-# [http://iproduct.org/wp-content/uploads/2016/10/Angular2_TypeScript_Iliev_2016_03.pdf Presentation 3: Introduction to Single Page Applications (SPA) Development Using Angular 2 and TypeScript]
+# [http://iproduct.org/wp-content/uploads/2016/11/Angular2_TypeScript_Iliev_2016_04.pdf Presentation 3: Angular 2 Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
 
-# [http://iproduct.org/wp-content/uploads/2016/11/Angular2_TypeScript_Iliev_2016_04.pdf Presentation 4: Angular 2 Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
+# [http://iproduct.org/wp-content/uploads/2016/11/Angular2_TypeScript_Iliev_2016_05.pdf Presentation 4: Angular 2 Template Syntax in Depth. Built-in and custom Pipes]
 
-# [http://iproduct.org/wp-content/uploads/2016/11/Angular2_TypeScript_Iliev_2016_05.pdf Presentation 5: Angular 2 Template Syntax in Depth. Built-in and custom Pipes]
+# [http://iproduct.org/wp-content/uploads/2016/11/Angular2_TypeScript_Iliev_2016_07.pdf Presentation 5: Angular 2: Http Client, JSONP, CORS, RxJS]
 
-# [http://iproduct.org/wp-content/uploads/2016/11/Angular2_TypeScript_Iliev_2016_07.pdf Presentation 7: Angular 2: Http Client, JSONP, CORS, RxJS]
-
-# [http://iproduct.org/wp-content/uploads/2016/11/Angular2_TypeScript_Iliev_2016_08.pdf Presentation 8: Angular 2 Advanced Components. Components Testing]
+# [http://iproduct.org/wp-content/uploads/2016/11/Angular2_TypeScript_Iliev_2016_08.pdf Presentation 6: Angular 2 Advanced Components. Components Testing]
 
 
 
