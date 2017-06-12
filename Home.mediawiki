@@ -1,4 +1,4 @@
-==Welcome to the Angular 2 and TypeScript Web Application Development wiki!==
+==Welcome to the Angular and TypeScript Web Application Development wiki!==
 
 === Course Program and Materials ===
 # [http://iproduct.org/wp-content/uploads/2017/03/IPT_Angular2_TypeScript.pdf Angular 2 + TypeScript Course Program [.PDF]]
