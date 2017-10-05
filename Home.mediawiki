@@ -1,7 +1,24 @@
 ==Welcome to the Angular and TypeScript Web Application Development wiki!==
 
-=== Course Program and Materials ===
-# [http://iproduct.org/wp-content/uploads/2017/03/IPT_Angular2_TypeScript.pdf Angular + TypeScript Course Program [.PDF]]
+=== Course Program ===
+
+# Introduction to TypeScript. - 3h
+2. Introduction: Concepts of Angular, App Archutecture. Build-in directives and pipes. - 3h
+3. Reactive Extensions for JS (RxJS). - 3h
+4. Webpack. Angular CLI. AOT. TODO App with Angular CLI. - 3h
+5. Services. Dependency Injection. - 2h
+6. Forms and Simple Validations. -  2h
+7. Reactive Forms. Custom Validations and multi-providers. - 2h
+8. Custom Pipes. Custom Directives. Renderer2. - 3h
+9. Routing and Navigation. Animations. - 3h
+10. Routing and Navigation 2 (data, resolves, guards, lazy loading). - 3h
+11. Zones. Change Detection. - 3h
+12. Redux Architecture. Predictable Reactive State Management - NGRX/store. Reselect-style computing of derived data with RxJS. - 3h
+13. Predictable Reactive State Management 2 - NGRX/effects. NGRX Router integration. IndexedDB integration. - 3h
+14. Working with websockets. Custiom Reactive Web Socket Implementation with RxJS. - 3h
+15. Angular i18n. Recap. Q&A. - 3h
+
+Обща продължителност: 42 часа
 
 # [https://docs.google.com/document/d/1f4-VxtFCHS1ivxC4oeXCvXxJcHs5gZd6mOGTBOo_Yes/edit?usp=sharing Online Knowledge Testing System (OKTS) - Project Summary + REST API Description]
 
@@ -21,6 +38,11 @@
 
 # [http://iproduct.org/wp-content/uploads/2017/04/Angular2_TypeScript_Iliev_2016_07.pdf Presentation 7: Angular Advanced Components. Components Testing]
 
+
+=== Older versions of Course Program and Materials ===
+# [http://iproduct.org/wp-content/uploads/2017/03/IPT_Angular2_TypeScript.pdf Angular + TypeScript Course Program [.PDF]]
+
+# [https://docs.google.com/document/d/1f4-VxtFCHS1ivxC4oeXCvXxJcHs5gZd6mOGTBOo_Yes/edit?usp=sharing Online Knowledge Testing System (OKTS) - Project Summary + REST API Description]
 
 
 
