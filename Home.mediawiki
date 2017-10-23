@@ -29,7 +29,7 @@ Total Duration: 42 hours
 
 # [http://iproduct.org/wp-content/uploads/2017/10/Angular2_TypeScript_Iliev_2017_03.pdf Presentation 3: Angular Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
 
-# [http://iproduct.org/wp-content/uploads/2017/04/Angular2_TypeScript_Iliev_2016_04.pdf Presentation 4: Angular Template Syntax in Depth. Built-in and custom Pipes]
+# [http://iproduct.org/wp-content/uploads/2017/10/Angular_Typescript_Netschek_Iliev_2017_04.pdf Presentation 4: Angular HTTP & RxJS]
 
 # [http://iproduct.org/wp-content/uploads/2017/04/Angular2_TypeScript_Iliev_2016_05.pdf Presentation 5: Routing and Navigation in Angular Single Page Apps]
 
