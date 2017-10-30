@@ -31,7 +31,7 @@ Total Duration: 42 hours
 
 # [http://iproduct.org/wp-content/uploads/2017/10/Angular_Typescript_Netschek_Iliev_2017_04.pdf Presentation 4: Angular HTTP Clients & RxJS]
 
-# [http://iproduct.org/wp-content/uploads/2017/04/Angular2_TypeScript_Iliev_2016_05.pdf Presentation 5: Routing and Navigation in Angular Single Page Apps]
+# [http://iproduct.org/wp-content/uploads/2017/10/Angular_Typescript_Netschek_Iliev_2017_05.pdf Presentation 5: Routing and Navigation in Angular Single Page Apps]
 
 # [http://iproduct.org/wp-content/uploads/2017/04/Angular2_TypeScript_Iliev_2016_06.pdf Presentation 6: Angular: Http Client, JSONP, CORS, RxJS]
 
