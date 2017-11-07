@@ -35,7 +35,7 @@ Total Duration: 42 hours
 
 # [http://iproduct.org/wp-content/uploads/2017/11/Angular_Typescript_Netschek_Iliev_2017_06.pdf Presentation 6: Advanced Components: Custom Pipes, Custom Directives, Renderer2, Zones, Change Detection]
 
-# [http://iproduct.org/wp-content/uploads/2017/11/Reactive-Extensions-for-Angular-NGRX.pdf Presentation 7: Reactive Extensions for Angular]
+# [http://iproduct.org/wp-content/uploads/2017/11/Reactive-Extensions-for-Angular-NGRX.pdf Presentation 7: Reactive Extensions for Angular - NGRX]
 
 
 === Older versions of Course Program and Materials ===
