@@ -27,7 +27,7 @@ Total Duration: 42 hours
 
 # [http://iproduct.org/wp-content/uploads/2017/10/Angular2_TypeScript_Iliev_2017_02.pdf Presentation 2: Introduction to Single Page Applications (SPA) Development Using Angular and TypeScript]
 
-# [http://iproduct.org/wp-content/uploads/2017/10/Angular2_TypeScript_Iliev_2017_03.pdf Presentation 3: Angular Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
+# [http://iproduct.org/wp-content/uploads/2018/03/Angular2_TypeScript_Iliev_2017_03.pdf Presentation 3: Angular Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
 
 # [http://iproduct.org/wp-content/uploads/2017/10/Angular_Typescript_Netschek_Iliev_2017_04.pdf Presentation 4: Angular HTTP Clients & RxJS]
 
