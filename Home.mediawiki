@@ -20,7 +20,9 @@
 
 Total Duration: 40 hours
 
-# [http://iproduct.org/wp-content/uploads/2018/03/IPT_SPA_Angular_TypeScript.pdf Detailed Angular + TypeScript Course Program in PDF]
+
+
+[http://iproduct.org/wp-content/uploads/2018/03/IPT_SPA_Angular_TypeScript.pdf Detailed Angular + TypeScript Course Program in PDF]
 === Presentations ===
 
 # [http://iproduct.org/wp-content/uploads/2018/02/Angular_Typescript_Iliev_2018_01.pdf Presentations 1: Introduction to TypeScript]
