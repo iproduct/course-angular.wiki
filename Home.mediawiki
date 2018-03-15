@@ -2,6 +2,8 @@
 
 === Course Program ===
 
+[http://iproduct.org/wp-content/uploads/2018/03/IPT_SPA_Angular_TypeScript.pdf Detailed Angular + TypeScript Course Program in PDF]
+
 # Introduction to TypeScript. - 3h
 # Introduction: Concepts of Angular, App Archutecture. Build-in directives and pipes. - 3h
 # Reactive Extensions for JS (RxJS). - 3h
@@ -20,9 +22,6 @@
 
 Total Duration: 40 hours
 
-
-
-[http://iproduct.org/wp-content/uploads/2018/03/IPT_SPA_Angular_TypeScript.pdf Detailed Angular + TypeScript Course Program in PDF]
 === Presentations ===
 
 # [http://iproduct.org/wp-content/uploads/2018/02/Angular_Typescript_Iliev_2018_01.pdf Presentations 1: Introduction to TypeScript]
