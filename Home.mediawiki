@@ -9,16 +9,16 @@
 # Services. Dependency Injection. - 2h
 # Forms and Simple Validations. -  2h
 # Reactive Forms. Custom Validations and multi-providers. - 2h
-# Custom Pipes. Custom Directives. Renderer2. - 3h
+# Custom Pipes. Custom Directives. Renderer2. - 2h
 # Routing and Navigation. Animations. - 3h
 # Routing and Navigation 2 (data, resolves, guards, lazy loading). - 3h
 # Zones. Change Detection. - 3h
 # Redux Architecture. Predictable Reactive State Management - NGRX/store. Reselect-style computing of derived data with RxJS. - 3h
 # Predictable Reactive State Management 2 - NGRX/effects. NGRX Router integration. IndexedDB integration. - 3h
-# Working with websockets. Custiom Reactive Web Socket Implementation with RxJS. - 3h
+# Working with websockets. Custiom Reactive Web Socket Implementation with RxJS. - 2h
 # Angular i18n. Recap. Q&A. - 3h
 
-Total Duration: 42 hours
+Total Duration: 40 hours
 
 
 === Presentations ===
