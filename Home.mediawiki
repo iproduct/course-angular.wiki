@@ -5,7 +5,7 @@
 [http://iproduct.org/wp-content/uploads/2018/03/IPT_SPA_Angular_TypeScript.pdf Detailed Angular + TypeScript Course Program in PDF]
 
 === Course Projects ===
-[https://docs.google.com/document/d/1dcNggJyZIG-GPLy9oKBCvuiMoRm5Cu2qz7_bXHJq1A8/edit?usp=sharing Project Summary - example template] - necessary to be discussed face-to-face with instructor during classes.
+[https://docs.google.com/document/d/1dcNggJyZIG-GPLy9oKBCvuiMoRm5Cu2qz7_bXHJq1A8/edit?usp=sharing Project Summary - example template] - necessary to be discussed face-to-face with instructor during classes - not later than 25.03.2019
 
 '''IMPORTANT''': All course participants should submit project proposal, structured according to provided template, by email to the instructor for approval, prior to exam date.
 
