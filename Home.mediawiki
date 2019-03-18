@@ -4,6 +4,12 @@
 
 [http://iproduct.org/wp-content/uploads/2018/03/IPT_SPA_Angular_TypeScript.pdf Detailed Angular + TypeScript Course Program in PDF]
 
+=== Course Projects ===
+[https://docs.google.com/document/d/1dcNggJyZIG-GPLy9oKBCvuiMoRm5Cu2qz7_bXHJq1A8/edit?usp=sharing Project Summary - example template] - necessary to be discussed face-to-face with instructor during classes.
+'''IMPORTANT''': All course participants should submit project proposal, structured according to provided template, by email to the instructor for approval, prior to exam date.
+
+=== Course Presentations ===
+
 # Introduction to TypeScript. - 3h
 # Introduction: Concepts of Angular, App Archutecture. Build-in directives and pipes. - 3h
 # Reactive Extensions for JS (RxJS). - 3h
