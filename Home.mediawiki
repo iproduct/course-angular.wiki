@@ -36,7 +36,7 @@ Total Duration: 40 hours
 
 === Presentations ===
 
-# [http://iproduct.org/wp-content/uploads/2018/04/Angular_Typescript_Iliev_2018_01.pdf Presentations 1: Introduction to TypeScript]
+# [https://github.com/iproduct/course-angular/blob/master/docs/IPT_Advanced_Angular_2019_01.pdf Presentations 1: Introduction to TypeScript]
 
 # [http://iproduct.org/wp-content/uploads/2019/02/Angular2_TypeScript_Iliev_2018_02.pdf Presentation 2: Introduction to Single Page Applications (SPA) Development Using Angular and TypeScript]
 
